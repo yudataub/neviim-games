@@ -6,7 +6,7 @@ window.KT_PRAISE = {
   audio: (function () {
     var c = document.currentScript, dir = c ? c.src.replace(/[^\/]*$/, "") : "../";
     var m = /^https?:\/\/(www\.)?kol-toda\.co\.il\/(.*)$/.exec(dir);
-    return (m ? "https://yudataub.github.io/kol-toda-files/" + m[2] : dir) + "audio-ach/";
+    return (m ? "https://www.kol-toda.co.il/kol-toda-files/" + m[2] : dir) + "audio-ach/";
   })(),
   tiers: [
     [ /* שֵׂכֶל וְזִכָּרוֹן – מַתָּנָה מֵה' */

@@ -80,7 +80,7 @@ header p{margin:4px 0 0;color:#5b4a6b}
 </style>
 <meta property="og:title" content="הדרך אל הארמון">
 <meta property="og:description" content="הדרך אל הארמון: בכל ספר של הנביאים כל משחק מקרב אתכם עוד צעד אל ארמון מלך העולם. מי שמגיע לארמון מקבל בונוס נקודות ונכנס לרשימת האלופים – הקול החמישי, הרב יהודה טאוב">
-<meta property="og:image" content="https://yudataub.github.io/kol-toda-og/og/sr-neviim-games-palace.jpg">
+<meta property="og:image" content="https://www.kol-toda.co.il/kol-toda-og/og/sr-neviim-games-palace.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:url" content="https://www.kol-toda.co.il/neviim-games/palace.html">
@@ -231,7 +231,7 @@ function ceremony(first){
   $('cn').onclick=()=>{ if(k<steps.length-1){k++;show();} else {if(au)au.pause();c.classList.remove('on');location.reload();} };
   show();
 }
-const ADIR=(function(){const d=location.href.replace(/[^\/]*$/,''),m=/^https?:\/\/(www\.)?kol-toda\.co\.il\/(.*)$/.exec(d);return (m?'https://yudataub.github.io/kol-toda-files/'+m[2]:d)+'audio-palace/'})();
+const ADIR=(function(){const d=location.href.replace(/[^\/]*$/,''),m=/^https?:\/\/(www\.)?kol-toda\.co\.il\/(.*)$/.exec(d);return (m?'https://www.kol-toda.co.il/kol-toda-files/'+m[2]:d)+'audio-palace/'})();
 let au=null;
 function voice(i){try{if(au){au.pause();au=null}if(i==null||lget('hq-mute')==='1')return;au=new Audio(ADIR+'c'+i+'.mp3');au.play().catch(()=>{})}catch(e){}}
 let posting=false;

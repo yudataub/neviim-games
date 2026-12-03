@@ -65,7 +65,7 @@ input[type=text]{font:inherit;padding:10px 12px;border:2px solid var(--boxBorder
 @media(max-width:520px){.mem{grid-template-columns:repeat(3,1fr)}.cols{gap:6px}}
 header{padding-top:58px!important}.bimg{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;border-radius:16px;margin:0 0 12px;box-shadow:0 4px 14px rgba(0,0,0,.15)}.bub{height:350px}.bub button{font-size:.88rem;line-height:1.25;padding:7px 9px}</style><meta property="og:title" content="בינגו: חלום לחם השעורים">
 <meta property="og:description" content="בינגו: חלום לחם השעורים">
-<meta property="og:image" content="https://yudataub.github.io/kol-toda-og/og/sr-neviim-games-shoftim-19.jpg">
+<meta property="og:image" content="https://www.kol-toda.co.il/kol-toda-og/og/sr-neviim-games-shoftim-19.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:url" content="https://www.kol-toda.co.il/neviim-games/shoftim/19.html">
@@ -97,7 +97,7 @@ var KIND={speed:'Q',survive:'Q',race:'Q',journey:'Q',build:'Q',reveal:'Q',millio
 function start(){
  document.getElementById('ttl').textContent=G.title;
  document.getElementById('sub').textContent='ספר '+G.book+' • '+G.chapters;
- app.innerHTML='<div class="card"><img class="bimg" src="https://yudataub.github.io/kol-toda-img-4/neviim-games/shoftim/img/shoftim-19.webp" alt="שופטים" width="1200" height="800"><div class="big">'+esc(G.emoji||'📖')+'</div>'
+ app.innerHTML='<div class="card"><img class="bimg" src="https://www.kol-toda.co.il/kol-toda-img-4/neviim-games/shoftim/img/shoftim-19.webp" alt="שופטים" width="1200" height="800"><div class="big">'+esc(G.emoji||'📖')+'</div>'
  +'<p><strong>מה חשוב לדעת:</strong> '+esc(G.know)+'</p>'
  +'<p><strong>איך משחקים:</strong> '+esc(INSTR[G.mech])+'</p>'
  +'<label for="nm">איך קוראים לך?</label><input id="nm" type="text" maxlength="30" placeholder="השם שלך">'
@@ -110,7 +110,7 @@ function start(){
 function finish(ok,tot,extra){window.KT&&KT.end();
  var p=tot?ok/tot:1,st=p>=.85?3:(p>=.6?2:1),pts=ok*10;saveBest(pts);
  var s='';for(var i=0;i<3;i++)s+=i<st?'⭐':'☆';
- app.innerHTML='<div class="card"><img class="bimg" src="https://yudataub.github.io/kol-toda-img-4/neviim-games/shoftim/img/shoftim-19.webp" alt="שופטים" width="1200" height="800"><div class="stars">'+s+'</div>'
+ app.innerHTML='<div class="card"><img class="bimg" src="https://www.kol-toda.co.il/kol-toda-img-4/neviim-games/shoftim/img/shoftim-19.webp" alt="שופטים" width="1200" height="800"><div class="stars">'+s+'</div>'
  +'<h2 style="text-align:center">כל הכבוד, '+esc(pname)+'!</h2>'
  +'<p style="text-align:center">'+ok+' מתוך '+tot+' • '+pts+' נקודות'+(extra?'<br>'+esc(extra):'')+'</p>'
  +'<div class="fb g"><strong>הרעיון לזכור:</strong> '+esc(G.know)+'</div>'
